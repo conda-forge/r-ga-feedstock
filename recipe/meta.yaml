@@ -3,7 +3,7 @@
 
 package:
   name: r-ga
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fe04d36471b9f8de64ddd92fa9f3447140dfc31c93841a0e435f017c99a9d636
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
